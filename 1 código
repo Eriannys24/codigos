@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<lang ="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial scale= 1.0">
+<title>KITTScaner-Super Máquina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1> K.I.T.T.-Scanner-Sistema Ativo</h1>
+<div class="KITT-painel" id="painel">
+</div>
+<div class="controles">
+<button onclick="iniciarAnimacao()"> Iniciar/Retomar</button>
+<button onclick="pararAnimacao()" class=btn-parar> Parar Sistema</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
